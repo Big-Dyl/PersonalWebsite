@@ -46,6 +46,22 @@ a {
     left: 10%
 }
 
+.home-intro {
+    max-width: 32rem;
+    margin: 0 0 1rem;
+}
+
+.home-intro h1 {
+    font-size: 1.4rem;
+    margin: 0 0 0.35rem;
+}
+
+.home-intro p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
 .sociallink{
     width:50px;
     padding: 5px;
